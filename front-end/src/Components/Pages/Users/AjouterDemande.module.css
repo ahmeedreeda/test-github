@@ -1,0 +1,102 @@
+.ajouterDossierContainer {
+  padding: 20px;
+  background-color: #f4f6f9;
+  min-height: 100vh;
+  max-width: 1000px;
+  margin: 0 auto;
+  border-radius: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2, h3 {
+  text-align: center;
+  color: #2e6b2e;
+  margin-bottom: 20px;
+}
+
+.alertSuccess, .alertDanger {
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.alertSuccess { background-color: #d4edda; color: #155724; }
+.alertDanger { background-color: #f8d7da; color: #721c24; }
+
+.selectContainer { margin-bottom: 20px; }
+.formSelect {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.formSelect:focus {
+  outline: none;
+  border-color: #70e000;
+  box-shadow: 0 0 8px #a5d6a7;
+}
+
+.btnSuccess, .btnPrimary {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 15px;
+}
+
+.btnSuccess { background-color: #70e000; color: #fff; }
+.btnSuccess:hover { background-color: #5ac000; transform: translateY(-2px); }
+
+.btnPrimary { background-color: #4CAF50; color: #fff; }
+.btnPrimary:hover { background-color: #388e3c; transform: translateY(-2px); }
+
+.form {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: all 0.5s ease;
+}
+
+.form.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.formGroup { margin-bottom: 15px; }
+.formLabel { 
+  font-weight: 600; 
+  color: #33691e; 
+  margin-bottom: 6px; 
+  display: block; 
+  font-size: 15px;
+}
+.formControl {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.formControl:hover, .formControl:focus {
+  border-color: #70e000;
+  box-shadow: 0 0 6px #a5d6a7;
+  outline: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ajouterDossierContainer { padding: 15px; }
+  .btnSuccess, .btnPrimary { width: 100%; }
+}

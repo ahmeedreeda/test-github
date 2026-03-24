@@ -1,0 +1,158 @@
+/* Container */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 24px;
+  background: #f4f8f5;
+}
+
+/* Card */
+.card {
+  background: #ffffff;
+  padding: 24px;
+  margin-bottom: 24px;
+  border-radius: 14px;
+  border-left: 6px solid #4CAF50;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.06);
+  animation: fadeIn 0.5s ease;
+}
+
+/* Title */
+.title {
+  margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #2e7d32;
+  text-align: left;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+/* Dossier box */
+.dossierBox {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #f1f8f4;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #dceedd;
+  transition: 0.3s;
+}
+.dossierBox:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+/* Status */
+.status {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+.accepted { background: linear-gradient(135deg, #4CAF50, #66BB6A); color: white; }
+.refused { background: linear-gradient(135deg, #f44336, #e57373); color: white; }
+.inprogress { background: linear-gradient(135deg, #2196F3, #64B5F6); color: white; }
+.pending { background: #fff3cd; color: #5c4a00; }
+
+/* Commentaire */
+.commentText {
+  margin-top: 10px;
+  padding: 12px 14px;
+  background: linear-gradient(90deg, #e8f5e9, #d0efd4);
+  border-left: 4px solid #4CAF50;
+  border-radius: 8px;
+  color: #2e7d32;
+  font-style: italic;
+  font-size: 14px;
+}
+
+/* Documents */
+.docsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+.docItem {
+  text-align: center;
+  background: #fafafa;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.3s ease;
+}
+.docItem:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.docItem img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+.docItem img:hover { transform: scale(1.05); cursor: pointer; }
+
+.notFound { color: #c62828; font-weight: bold; }
+
+/* Buttons */
+.btn, .deleteBtn {
+  display: block;
+  max-width: 300px;
+  margin: 15px auto;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn { background: #2e7d32; color: white; }
+.btn:hover { background: #1b5e20; transform: scale(1.03); }
+.deleteBtn { background: #e53935; color: white; }
+.deleteBtn:hover { background: #c62828; transform: scale(1.03); }
+
+/* Edit Button */
+.editBtn {
+  margin-top: 10px;
+  padding: 10px 16px;
+  background: #81c784;
+  color: #1b5e20;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.editBtn:hover {
+  background: #66bb6a;
+  color: white;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .grid { grid-template-columns: 1fr; }
+  .docsGrid { grid-template-columns: 1fr; }
+  .editBtn, .btn, .deleteBtn { width: 100%; padding: 12px; }
+}
+@media (max-width: 480px) {
+  .grid, .docsGrid { grid-template-columns: 1fr; gap: 10px; }
+  .editBtn, .btn, .deleteBtn { font-size: 14px; padding: 10px; }
+}
+
